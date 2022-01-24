@@ -12,9 +12,10 @@
 
 # CLASES Y METODOS
 
+![Clases](https://github.com/JavierPerroux/document/blob/main/ClasesFmwk.jpg)
+
 ## DataBaseExecution
 ### DatabaseExecution()
-### DatabaseExecution(ElProcess elProcess)
 ### DatabaseExecution(Connection conn)
 ### DatabaseExecution(JSONObject jsonConfig, DBConnection dbConnection)
 
