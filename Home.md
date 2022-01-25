@@ -1,11 +1,24 @@
 # DataIngestionFmwk
 
-### La aplicación DataIngestionFmwk lee los procesos a efectuarse desde un bucket definido en el archivo de configuración usando la conexión a base de datos definida en el archivo de conexiones y elegida dinámicamente, desde el archivo que describe el proceso.
+## Definición
 
-### Para el correcto funcionamiento de esta aplicación se debe tener instalado Java en la versión 1.8
+El programa lee los procesos a efectuarse desde un bucket definido en el archivo de configuración usando la conexión a base de datos definida en el archivo de conexiones y elegida dinámicamente, desde el archivo que describe el proceso.
+
+
+
+En el archivo que se describe el proceso también se define el formato de archivo donde se guardan los resultados de las consultas, asi como tambien el bucket, el nombre y carpeta de el archivo de control, archivo que guarda datos de cada consulta, como cantidad de registros, nombre de tablas, columnas y tipos de datos de esas columnas.
+
+## Requerimientos
+
+Para el correcto funcionamiento de esta aplicación se debe tener instalado Java en la versión 1.8.
+
+
+
+
+## Ejecución y prueba.
 
 ### Al momento de ejecutar la aplicación, tenemos una serie de parámetros(opcionales), para hacerlo.
-* -t [false/true] .Este parámetro indicará si la aplicación se ejecutará en modo test o no
+* -t [false/true] Este parámetro indicará si la aplicación se ejecutará en modo test o no.
 * -f [nombre del archivo]
 * -d [nombre del directorio]
 
